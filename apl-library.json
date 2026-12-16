@@ -1,0 +1,20 @@
+{
+  "name": "mltreelib",
+  "package": "mltreelib",
+  "version": "1.0.0",
+  "title": "مكتبة mltreelib للغة APL",
+  "description": "مكتبة mltreelib للغة APL. كلمات عربية للغة APL تلف حزمة mltreelib.",
+  "entry": "mltreelib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mltreelib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mltreelib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mltreelib"
+}
